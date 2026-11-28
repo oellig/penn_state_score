@@ -3,11 +3,11 @@
   "opponent": "Maryland Terrapins",
   "status": "IN_PROGRESS",
   "period": "Q4",
-  "penn_state_score": 17,
+  "penn_state_score": 23,
   "opponent_score": 26,
-  "score_difference": -9,
+  "score_difference": -3,
   "game_id": "401858539",
   "event": "SCORE_CHANGED",
-  "scoring_team": "OPPONENT",
-  "event_id": "401858539-17-26"
+  "scoring_team": "PENN_STATE",
+  "event_id": "401858539-23-26"
 }
