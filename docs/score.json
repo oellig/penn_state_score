@@ -4,10 +4,10 @@
   "status": "IN_PROGRESS",
   "period": "Q2",
   "penn_state_score": 3,
-  "opponent_score": 16,
-  "score_difference": -13,
+  "opponent_score": 22,
+  "score_difference": -19,
   "game_id": "401858539",
   "event": "SCORE_CHANGED",
   "scoring_team": "OPPONENT",
-  "event_id": "401858539-3-16"
+  "event_id": "401858539-3-22"
 }
