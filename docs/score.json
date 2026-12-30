@@ -3,11 +3,11 @@
   "opponent": "Kentucky Wildcats",
   "status": "IN_PROGRESS",
   "period": "Q2",
-  "penn_state_score": 7,
+  "penn_state_score": 13,
   "opponent_score": 7,
-  "score_difference": 0,
+  "score_difference": 6,
   "game_id": "401874428",
   "event": "SCORE_CHANGED",
-  "scoring_team": "OPPONENT",
-  "event_id": "401874428-7-7"
+  "scoring_team": "PENN_STATE",
+  "event_id": "401874428-13-7"
 }
